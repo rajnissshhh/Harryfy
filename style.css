@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap');
+body{
+    background-color:antiquewhite;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+  font-family: 'Ubuntu', sans-serif;
+}
+nav ul{
+    display:flex;
+    align-items: center;
+    list-style-type: none;
+    background-color: black;
+    height: 65px;
+    color:white;
+
+}
+nav ul li{
+    padding:0 12px;
+}
+.brand img{
+    width: 44px;
+    padding: 0 8px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+.container{
+    min-height: 63vh;
+    background-color: black;
+    color:rgb(69, 38, 38);
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url(harrys-house.jpg);
+    background-size: cover;       /* 🔥 important */
+    background-position: center;  /* center the image */
+    background-repeat: no-repeat;
+}
+.bottom{
+    width: 100%;
+    position:fixed;
+    background-color: black;
+    color: white;
+    height: 80px;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.icons{
+    margin-top: 15px;
+}
+#myprogressbar{
+    width:80vw;
+    height: 5px;
+    cursor: pointer;
+} 
+.songlist{
+    width:60%;
+}
+.songitemcontainer{
+    margin: top 74px;
+}
+.songitem{
+    padding: 0 12px;
+    height: 50px;
+    display:flex;
+    background-color: rgb(255, 255, 255,0.6);
+    backdrop-filter: blur(8px);
+    width: 80%;
+    margin: 12px 0;
+    align-items: center;
+    border-radius: 34px;
+}
+.songitem img{
+    width: 43px;
+    margin:0 23px;
+    border-radius: 34px;
+}
+.songlistplay{
+    margin:0 23px;
+    margin-left: auto;   /* pushes it to the right */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.songlistplay i{
+    cursor: pointer;;
+}
+.songinfo{
+    position: absolute;
+    font-family: 'Ubuntu', sans-serif;
+    left:10vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.songinfo img{
+    opacity: 0;
+    transition:opacity 0.5s ease-in;
+}
