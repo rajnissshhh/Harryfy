@@ -1,6 +1,7 @@
 console.log('Welcome to spotify');
 
 // Songs array
+//hello
 let songs = [
     {songName:"Watermelon Sugar", filepath:'Harry Styles - Watermelon Sugar (Official Video).mp3', coverpath:'Watermelon_Sugar_-_Harry_Styles.png'},
     {songName:"Watermelon Sugar", filepath:'Harry Styles - Watermelon Sugar (Official Video).mp3', coverpath:'Watermelon_Sugar_-_Harry_Styles.png'}
